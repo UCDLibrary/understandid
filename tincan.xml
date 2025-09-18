@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tincan xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://projecttincan.com/tincan.xsd">
+  <activities>
+    <activity id="http://B3lIdWUIjqsnefc-KHMJMsPFV9vL9Gsm_rise" type="http://adlnet.gov/expapi/activities/course">
+      <name lang="en-US">Understanding Your Academic Online Identity</name>
+      <description lang="en-US">A &amp;nbsp;percentage of your interactions with lecturers and classmates during your study at UCD will take place on online platforms. Whether you are using your course management software to access a module, emailing your lecturer or doing group work, there will often be an online component to your studies. This unit will help you think about effective and positive ways to carry out your academic activity online.&amp;nbsp;&lt;br&gt;&lt;strong&gt;At the end of this 20-minute lesson you will:&lt;/strong&gt;&lt;ol&gt;&lt;li&gt;Understand the principles of etiquette in academic settings, online and offline.&lt;/li&gt;&lt;li&gt;Be able to communicate and collaborate effectively with lecturers and classmates in online spaces.&lt;/li&gt;&lt;li&gt;Understand the copyright implications of creating or reproducing online content.&lt;/li&gt;&lt;li&gt;Understand the consequences of negative practices in online academic settings.&lt;/li&gt;&lt;/ol&gt;</description>
+      <launch lang="en-US">index.html</launch>
+    </activity>
+      <activity id="http://B3lIdWUIjqsnefc-KHMJMsPFV9vL9Gsm_rise/6UBq0jbedFq169zLmC3FiqTel8DoC5Zp" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Lesson Navigation and Accessibility Features/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://B3lIdWUIjqsnefc-KHMJMsPFV9vL9Gsm_rise/5gJOKdEJs_Y0keSWodwjdMzHplzArSrC" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Netiquette in Academic Settings/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://B3lIdWUIjqsnefc-KHMJMsPFV9vL9Gsm_rise/cZ692fFsmbK_oeh-xqhpjJCmMUj3kZah" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Scenario 1: Requesting a Reference from a Lecturer/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://B3lIdWUIjqsnefc-KHMJMsPFV9vL9Gsm_rise/nOs6edkbAYCGk5NwkhVs-5NitRLzW4jQ" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Academic Online Collaboration/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://B3lIdWUIjqsnefc-KHMJMsPFV9vL9Gsm_rise/NHXC3nYfyAMAW4hkvYlcpwFWRskvmQ4L" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Scenario 2: Contributing to Group Projects/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://B3lIdWUIjqsnefc-KHMJMsPFV9vL9Gsm_rise/kq8Z_uCMsGA30tsfKYaxnWvzB-LpW6lQ" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Online Content Creation/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://B3lIdWUIjqsnefc-KHMJMsPFV9vL9Gsm_rise/-ONo771YaZmUSza_Y5DRfuwMYjJdgEhO" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Academic Online Identity Quiz/quiz</name>
+      <description lang="en-US">Now you have reached the end of this tutorial, it&amp;#39;s time to test your knowledge of academic online identity with our short quiz. We&amp;#39;ll be asking you questions about academic online behaviour and etiquette so if you want to revise any of the previous content now is the time to do so. </description>
+    </activity>
+                                  
+<activity id="http://B3lIdWUIjqsnefc-KHMJMsPFV9vL9Gsm_rise/-ONo771YaZmUSza_Y5DRfuwMYjJdgEhO/cl1545jrz001k266mkke9je63" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">Netiquette is short for...</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cl1545jrz001m266mxxtmip1o</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cl1545jrz001l266mehpu9b9w</id>
+    <description lang="en-US">Internet inequities</description>
+  </component>
+    <component>
+    <id>choice_cl1545jrz001m266mxxtmip1o</id>
+    <description lang="en-US">Internet etiquette</description>
+  </component>
+    <component>
+    <id>choice_cl15497v2001s266m6dgqmf43</id>
+    <description lang="en-US">Network equity</description>
+  </component>
+    <component>
+    <id>choice_cl1549cf7001t266mxby77yqe</id>
+    <description lang="en-US">Necessary etiquette</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://B3lIdWUIjqsnefc-KHMJMsPFV9vL9Gsm_rise/-ONo771YaZmUSza_Y5DRfuwMYjJdgEhO/cl1545jrz001n266m2unzk6gj" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">Having a good understanding of netiquette is important for&amp;hellip;(Select all that apply)</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cl1545jrz001o266mh3quffyz</correctResponsePattern>
+    <correctResponsePattern>choice_cl1545jrz001q266mqeal37zt</correctResponsePattern>
+    <correctResponsePattern>choice_cl1545jrz001r266m5rrqddfj</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cl1545jrz001o266mh3quffyz</id>
+    <description lang="en-US">Making a good impression on those you interact with online</description>
+  </component>
+    <component>
+    <id>choice_cl1545jrz001q266mqeal37zt</id>
+    <description lang="en-US">Preventing miscommunication</description>
+  </component>
+    <component>
+    <id>choice_cl1545jrz001r266m5rrqddfj</id>
+    <description lang="en-US">Understanding the limitations of online communications</description>
+  </component>
+    <component>
+    <id>choice_cl1545jrz001p266mv6sddyqu</id>
+    <description lang="en-US">Passing your exams in college</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://B3lIdWUIjqsnefc-KHMJMsPFV9vL9Gsm_rise/-ONo771YaZmUSza_Y5DRfuwMYjJdgEhO/cl154rh8x0066266mmggj6t0c" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">What is the golden rule of netiquette? (Select one)</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cl154sz820069266mvt2rla5c</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cl154rh8x0067266m46zenscc</id>
+    <description lang="en-US">Use appropriate grammar in online correspondence</description>
+  </component>
+    <component>
+    <id>choice_cl154rh8x0068266mx80dvvgv</id>
+    <description lang="en-US">Don&amp;rsquo;t use sarcasm</description>
+  </component>
+    <component>
+    <id>choice_cl154sz820069266mvt2rla5c</id>
+    <description lang="en-US">Remember the human!</description>
+  </component>
+    <component>
+    <id>choice_cl154tcxe006a266mzdj387oi</id>
+    <description lang="en-US">Be polite</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://B3lIdWUIjqsnefc-KHMJMsPFV9vL9Gsm_rise/-ONo771YaZmUSza_Y5DRfuwMYjJdgEhO/cl154up9z006b266m7q3skqsc" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">Identify examples of &lt;strong&gt;inappropriate&lt;/strong&gt; interactions with classmates and lecturers [Select all that apply)</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cl154upa0006e266mtiww7ick</correctResponsePattern>
+    <correctResponsePattern>choice_cl154upa0006f266mf99myvaa</correctResponsePattern>
+    <correctResponsePattern>choice_cl154xsra009r266m32b6j8vg</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cl154upa0006c266m90pohaep</id>
+    <description lang="en-US">Participating in group discussions</description>
+  </component>
+    <component>
+    <id>choice_cl154upa0006e266mtiww7ick</id>
+    <description lang="en-US">Recording a lecture without requesting permission</description>
+  </component>
+    <component>
+    <id>choice_cl154upa0006f266mf99myvaa</id>
+    <description lang="en-US">Taking a photo of a lecturer and posting it on your social media</description>
+  </component>
+    <component>
+    <id>choice_cl154upa0006d266m19i44oyl</id>
+    <description lang="en-US">Asking questions in a lecture or tutorial</description>
+  </component>
+    <component>
+    <id>choice_cl154xsra009r266m32b6j8vg</id>
+    <description lang="en-US">Sharing personal information about a classmate to a tutorial group</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://B3lIdWUIjqsnefc-KHMJMsPFV9vL9Gsm_rise/-ONo771YaZmUSza_Y5DRfuwMYjJdgEhO/cl154yurr00a0266m6dfqxr8r" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">True or false? You can use any photo online without giving credit to its author</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cl154yurs00a2266md3udev40</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cl154yurs00a1266mz7v4c35x</id>
+    <description lang="en-US">True</description>
+  </component>
+    <component>
+    <id>choice_cl154yurs00a2266md3udev40</id>
+    <description lang="en-US">False</description>
+  </component>
+    </choices>
+  </activity>
+                      <activity id="http://B3lIdWUIjqsnefc-KHMJMsPFV9vL9Gsm_rise/gjs9RM86-HkMZ8feyaefjoEOW71PcGDr" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">End of Tutorial/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://B3lIdWUIjqsnefc-KHMJMsPFV9vL9Gsm_rise/FIzE1QZXPQmLLcKHDLbn2Jrb6ecTMVDy" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Acknowledgements/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+        </activities>
+</tincan>
